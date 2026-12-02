@@ -1,2 +1,14 @@
 .idea/
 **/.DS_Store
+
+# Scala CLI / BSP / Metals build state
+.bsp/
+.scala-build/
+.bloop/
+.metals/
+
+# sbt / compiled output
+target/
+project/target/
+project/project/
+*.class
